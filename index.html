@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi colección de Shinys</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <h1>✨ MI SHOWCASE ✨</h1>
+            <p>Mis Pokémon shiny conseguidos en PokeMMO</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <span id="totalShinys">0</span>
+                <p>Shinys</p>
+            </div>
+
+            <div class="stat-card">
+                <span id="totalOT">0</span>
+                <p>OT</p>
+            </div>
+
+            <div class="stat-card">
+                <span id="totalRegiones">0</span>
+                <p>Regiones</p>
+            </div>
+
+        </section>
+
+        <section class="filters">
+
+            <input
+                type="text"
+                id="buscador"
+                placeholder="Buscar Pokémon..."
+            >
+
+            <select id="filtroRegion">
+                <option value="todos">Todas las regiones</option>
+                <option value="Kanto">Kanto</option>
+                <option value="Johto">Johto</option>
+                <option value="Hoenn">Hoenn</option>
+                <option value="Sinnoh">Sinnoh</option>
+                <option value="Teselia">Teselia</option>
+            </select>
+
+        </section>
+
+        <section>
+
+            <h2>Mis Shinys</h2>
+
+            <div
+                id="pokemonContainer"
+                class="pokemon-grid">
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            Mi colección de Pokémon Shiny - PokeMMO
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

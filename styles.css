@@ -1,0 +1,359 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+        linear-gradient(
+            135deg,
+            #111827,
+            #1f2937
+        );
+
+    color: white;
+
+    min-height: 100vh;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+
+    background:
+        linear-gradient(
+            90deg,
+            #7c3aed,
+            #2563eb
+        );
+
+    padding: 45px 20px;
+
+    text-align: center;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0, 0, 0, 0.3);
+}
+
+.header h1 {
+
+    font-size: 38px;
+
+    margin-bottom: 10px;
+}
+
+.header p {
+
+    color: #e5e7eb;
+
+    font-size: 17px;
+}
+
+/* =========================
+   CONTENEDOR
+========================= */
+
+.container {
+
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 40px 0;
+}
+
+/* =========================
+   ESTADÍSTICAS
+========================= */
+
+.stats {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            3,
+            1fr
+        );
+
+    gap: 20px;
+
+    margin-bottom: 40px;
+}
+
+.stat-card {
+
+    background: #1f2937;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow:
+        0 5px 15px
+        rgba(0, 0, 0, 0.25);
+}
+
+.stat-card span {
+
+    display: block;
+
+    font-size: 32px;
+
+    font-weight: bold;
+
+    color: #facc15;
+}
+
+.stat-card p {
+
+    margin-top: 8px;
+
+    color: #d1d5db;
+}
+
+/* =========================
+   FILTROS
+========================= */
+
+.filters {
+
+    display: flex;
+
+    gap: 15px;
+
+    margin-bottom: 40px;
+}
+
+.filters input,
+.filters select {
+
+    padding: 13px 15px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    outline: none;
+}
+
+.filters input {
+
+    flex: 1;
+}
+
+.filters select {
+
+    min-width: 180px;
+}
+
+/* =========================
+   TÍTULO
+========================= */
+
+h2 {
+
+    margin-bottom: 20px;
+
+    font-size: 26px;
+}
+
+/* =========================
+   GRID POKEMON
+========================= */
+
+.pokemon-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fill,
+            minmax(
+                220px,
+                1fr
+            )
+        );
+
+    gap: 25px;
+}
+
+/* =========================
+   TARJETA
+========================= */
+
+.pokemon-card {
+
+    background:
+        linear-gradient(
+            145deg,
+            #1f2937,
+            #111827
+        );
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    position: relative;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.08);
+}
+
+.pokemon-card:hover {
+
+    transform:
+        translateY(-8px);
+
+    box-shadow:
+        0 15px 30px
+        rgba(0, 0, 0, 0.45);
+}
+
+/* =========================
+   IMAGEN
+========================= */
+
+.pokemon-image {
+    height: 220px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(
+            circle,
+            #374151,
+            #111827
+        );
+}
+
+.pokemon-image img {
+    width: 150px;
+    height: 150px;
+
+    object-fit: contain;
+
+    /*
+        Importante para sprites pixel art.
+        Evita que se vean borrosos.
+    */
+    image-rendering: pixelated;
+
+    transition:
+        transform 0.3s ease;
+}
+
+.pokemon-card:hover
+.pokemon-image img {
+    transform: scale(1.15);
+}
+
+/* =========================
+   INFO
+========================= */
+
+.pokemon-info {
+
+    padding: 18px;
+}
+
+.pokemon-info h3 {
+
+    font-size: 22px;
+
+    margin-bottom: 10px;
+}
+
+.shiny-label {
+
+    display: inline-block;
+
+    background: #facc15;
+
+    color: #111827;
+
+    padding:
+        4px 9px;
+
+    border-radius: 15px;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    margin-bottom: 12px;
+}
+
+.pokemon-info p {
+
+    margin:
+        7px
+        0;
+
+    color: #d1d5db;
+
+    font-size: 14px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+
+    margin-top: 50px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    background: #0f172a;
+
+    color: #9ca3af;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (
+    max-width: 700px
+) {
+
+    .stats {
+
+        grid-template-columns:
+            1fr;
+    }
+
+    .filters {
+
+        flex-direction:
+            column;
+    }
+
+    .header h1 {
+
+        font-size: 28px;
+    }
+}
