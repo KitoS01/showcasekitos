@@ -25,7 +25,7 @@ const pokemons = [
         region: "Hoenn",
         ot: true,
         fecha: "18/06/2026",
-        encuentros: 60431
+        encuentros: 714
     },
     {
         nombre: "swadloon",
