@@ -194,7 +194,43 @@ const pokemons = [
         ot: true,
         fecha: "12/07/2025",
         encuentros: 5331
+    },
+    {
+        nombre: "mienfoo",
+        region: "Teselia",
+        ot: true,
+        fecha: "05/07/2025",
+        encuentros: 0
+    },
+    {
+        nombre: "gastrodon",
+        region: "Sinnoh",
+        ot: true,
+        fecha: "29/06/2025",
+        encuentros: 0
+    },
+    {
+        nombre: "koffing",
+        region: "Johto",
+        ot: true,
+        fecha: "18/06/2025",
+        encuentros: 0
+    },
+    {
+        nombre: "onix",
+        region: "Kanto",
+        ot: true,
+        fecha: "08/06/2025",
+        encuentros: 0
+    },
+    {
+        nombre: "shuppet",
+        region: "Hoenn",
+        ot: true,
+        fecha: "29/05/2025",
+        encuentros: 0
     }
+
 ];
 
 
