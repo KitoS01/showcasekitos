@@ -1,271 +1,113 @@
-const pokemons = [
-    {
-        nombre: "pinsir",
-        region: "Hoenn",
-        ot: true,
-        fecha: "25/08/2026",
-        encuentros: 34314
-    },
-    {
-        nombre: "floatzel",
-        region: "Sinnoh",
-        ot: true,
-        fecha: "18/08/2026",
-        encuentros: 94937
-    },
-    {
-        nombre: "beedrill",
-        region: "Kanto",
-        ot: true,
-        fecha: "01/08/2026",
-        encuentros: 43524
-    },
-    {
-        nombre: "loudred",
-        region: "Hoenn",
-        ot: true,
-        fecha: "18/06/2026",
-        encuentros: 714
-    },
-    {
-        nombre: "swadloon",
-        region: "Teselia",
-        ot: true,
-        fecha: "16/06/2026",
-        encuentros: 60431
-    },
-    {
-        nombre: "poliwag",
-        region: "Kanto",
-        ot: true,
-        fecha: "19/05/2026",
-        encuentros: 24828
-    },
-    {
-        nombre: "budew",
-        region: "Sinnoh",
-        ot: true,
-        fecha: "01/05/2026",
-        encuentros: 22088
-    },
-    {
-        nombre: "magikarp",
-        region: "Johto",
-        ot: true,
-        fecha: "01/04/2026",
-        encuentros: 3185
-    },
-    {
-        nombre: "joltik",
-        region: "Teselia",
-        ot: true,
-        fecha: "30/03/2026",
-        encuentros: 2894
-    },
-    {
-        nombre: "flaaffy",
-        region: "Johto",
-        ot: true,
-        fecha: "28/03/2026",
-        encuentros: 32542
-    },
-    {
-        nombre: "gabite",
-        region: "Sinnoh",
-        ot: true,
-        fecha: "20/03/2026",
-        encuentros: 34112
-    },
-    {
-        nombre: "jigglypuff",
-        region: "Teselia",
-        ot: true,
-        fecha: "18/02/2026",
-        encuentros: 43165
-    },
-    {
-        nombre: "horsea",
-        region: "Johto",
-        ot: true,
-        fecha: "31/01/2026",
-        encuentros: 18843
-    },
-    {
-        nombre: "karrablast",
-        region: "Teselia",
-        ot: true,
-        fecha: "13/01/2026",
-        encuentros: 25169
-    },
-    {
-        nombre: "heatmor",
-        region: "Teselia",
-        ot: true,
-        fecha: "11/01/2026",
-        encuentros: 18780
-    },
-    {
-        nombre: "vanillish",
-        region: "Teselia",
-        ot: true,
-        fecha: "30/12/2025",
-        encuentros: 14830
-    },
-    {
-        nombre: "hoothoot",
-        region: "Sinnoh",
-        ot: true,
-        fecha: "26/11/2025",
-        encuentros: 17539
-    },
-    {
-        nombre: "deino",
-        region: "Teselia",
-        ot: true,
-        fecha: "18/11/2025",
-        encuentros: 18171
-    },
-    {
-        nombre: "dratini",
-        region: "Johto",
-        ot: true,
-        fecha: "27/10/2025",
-        encuentros: 62257
-    },
-    {
-        nombre: "litwick",
-        region: "Teselia",
-        ot: true,
-        fecha: "09/10/2025",
-        encuentros: 12550
-    },
-    {
-        nombre: "sneasel",
-        region: "Sinnoh",
-        ot: true,
-        fecha: "25/09/2025",
-        encuentros: 20056
-    },
-    {
-        nombre: "shelmet",
-        region: "Teselia",
-        ot: true,
-        fecha: "13/09/2025",
-        encuentros: 22554
-    },
-    {
-        nombre: "lanturn",
-        region: "Hoenn",
-        ot: true,
-        fecha: "02/09/2025",
-        encuentros: 33934
-    },
-    {
-        nombre: "golett",
-        region: "Teselia",
-        ot: true,
-        fecha: "13/08/2025",
-        encuentros: 15661
-    },
-    {
-        nombre: "Smeargle",
-        region: "Hoenn",
-        ot: true,
-        fecha: "08/08/2025",
-        encuentros: 21350
-    },
-    {
-        nombre: "Ariados",
-        region: "Hoenn",
-        ot: true,
-        fecha: "24/07/2025",
-        encuentros: 23688
-    },
-    {
-        nombre: "budew",
-        region: "Sinnoh",
-        ot: true,
-        fecha: "17/07/2025",
-        encuentros: 22554
-    },
-    {
-        nombre: "woobat",
-        region: "Teselia",
-        ot: true,
-        fecha: "12/07/2025",
-        encuentros: 5331
-    },
-    {
-        nombre: "mienfoo",
-        region: "Teselia",
-        ot: true,
-        fecha: "05/07/2025",
-        encuentros: 0
-    },
-    {
-        nombre: "gastrodon",
-        region: "Sinnoh",
-        ot: true,
-        fecha: "29/06/2025",
-        encuentros: 0
-    },
-    {
-        nombre: "koffing",
-        region: "Johto",
-        ot: true,
-        fecha: "18/06/2025",
-        encuentros: 0
-    },
-    {
-        nombre: "onix",
-        region: "Kanto",
-        ot: true,
-        fecha: "08/06/2025",
-        encuentros: 0
-    },
-    {
-        nombre: "shuppet",
-        region: "Hoenn",
-        ot: true,
-        fecha: "29/05/2025",
-        encuentros: 0
-    }
-
-];
+let pokemons = [];
 
 
 const container =
-    document.getElementById("pokemonContainer");
+    document.getElementById(
+        "pokemonContainer"
+    );
 
 const buscador =
-    document.getElementById("buscador");
+    document.getElementById(
+        "buscador"
+    );
 
 const filtroRegion =
-    document.getElementById("filtroRegion");
+    document.getElementById(
+        "filtroRegion"
+    );
 
 
-/* =========================
-   CONSULTAR POKEAPI
-========================= */
+// ============================================
+// API PROPIA
+// ============================================
 
-async function obtenerPokemon(nombre) {
+const API_URL =
+    "http://localhost:3000/api/pokemons";
+
+
+// ============================================
+// CARGAR POKEMON DESDE MONGODB
+// ============================================
+
+async function cargarPokemons() {
 
     try {
 
-        const response = await fetch(
-            `https://pokeapi.co/api/v2/pokemon/${nombre.toLowerCase()}`
-        );
+        container.innerHTML = `
+            <div class="loading">
+                Cargando Pokémon...
+            </div>
+        `;
+
+
+        const response =
+            await fetch(
+                API_URL
+            );
+
 
         if (!response.ok) {
+
+            throw new Error(
+                "No fue posible obtener los Pokémon"
+            );
+        }
+
+
+        pokemons =
+            await response.json();
+
+
+        await mostrarPokemons(
+            pokemons
+        );
+
+
+        actualizarEstadisticas();
+
+    }
+    catch (error) {
+
+        console.error(
+            "Error cargando Pokémon:",
+            error
+        );
+
+
+        container.innerHTML = `
+            <div class="loading">
+                Error cargando Pokémon.
+            </div>
+        `;
+    }
+}
+
+
+// ============================================
+// POKEAPI
+// ============================================
+
+async function obtenerPokemon(
+    nombre
+) {
+
+    try {
+
+        const response =
+            await fetch(
+                `https://pokeapi.co/api/v2/pokemon/${nombre.toLowerCase()}`
+            );
+
+
+        if (!response.ok) {
+
             throw new Error(
                 `No se encontró ${nombre}`
             );
         }
 
-        const data =
-            await response.json();
 
-        return data;
+        return await response.json();
 
     }
     catch (error) {
@@ -280,18 +122,22 @@ async function obtenerPokemon(nombre) {
 }
 
 
-/* =========================
-   OBTENER IMAGEN SHINY
-========================= */
+// ============================================
+// IMAGEN SHINY
+// ============================================
 
-function obtenerImagenShiny(data) {
+function obtenerImagenShiny(
+    data
+) {
 
     if (!data) {
+
         return "";
     }
 
+
     return (
-        // GIF shiny animado de Pokémon Black / White
+
         data.sprites
             ?.versions
             ?.["generation-v"]
@@ -301,7 +147,6 @@ function obtenerImagenShiny(data) {
 
         ||
 
-        // Si no existe GIF, sprite shiny estático de Black / White
         data.sprites
             ?.versions
             ?.["generation-v"]
@@ -310,13 +155,11 @@ function obtenerImagenShiny(data) {
 
         ||
 
-        // Si tampoco existe, sprite shiny general
         data.sprites
             ?.front_shiny
 
         ||
 
-        // Último respaldo
         data.sprites
             ?.front_default
 
@@ -327,11 +170,27 @@ function obtenerImagenShiny(data) {
 }
 
 
-/* =========================
-   MOSTRAR POKEMON
-========================= */
+// ============================================
+// MOSTRAR POKEMON
+// ============================================
 
-async function mostrarPokemons(lista) {
+async function mostrarPokemons(
+    lista
+) {
+
+    if (
+        lista.length === 0
+    ) {
+
+        container.innerHTML = `
+            <div class="loading">
+                No se encontraron Pokémon.
+            </div>
+        `;
+
+        return;
+    }
+
 
     container.innerHTML = `
         <div class="loading">
@@ -345,6 +204,7 @@ async function mostrarPokemons(lista) {
 
             lista.map(
                 async pokemon => {
+
 
                     const data =
                         await obtenerPokemon(
@@ -420,7 +280,9 @@ async function mostrarPokemons(lista) {
 
                                 <p>
                                     📅 Fecha:
-                                    ${pokemon.fecha}
+                                    ${formatearFecha(
+                                        pokemon.fecha
+                                    )}
                                 </p>
 
 
@@ -433,7 +295,9 @@ async function mostrarPokemons(lista) {
                                         ${
                                             pokemon
                                                 .encuentros
-                                                .toLocaleString()
+                                                .toLocaleString(
+                                                    "es-MX"
+                                                )
                                         }
                                     </p>
                                     `
@@ -470,23 +334,66 @@ async function mostrarPokemons(lista) {
 }
 
 
-/* =========================
-   CAPITALIZAR
-========================= */
+// ============================================
+// FECHA
+// ============================================
 
-function capitalizar(texto) {
+function formatearFecha(
+    fecha
+) {
+
+    if (!fecha) {
+
+        return "";
+    }
+
+
+    const date =
+        new Date(fecha);
+
+
+    return date.toLocaleDateString(
+        "es-MX",
+        {
+            day:
+                "2-digit",
+
+            month:
+                "2-digit",
+
+            year:
+                "numeric",
+
+            timeZone:
+                "UTC"
+        }
+    );
+}
+
+
+// ============================================
+// CAPITALIZAR
+// ============================================
+
+function capitalizar(
+    texto
+) {
 
     return (
-        texto.charAt(0).toUpperCase()
+        texto
+            .charAt(0)
+            .toUpperCase()
+
         +
+
         texto.slice(1)
     );
 }
 
 
-/* =========================
-   ESTADÍSTICAS
-========================= */
+// ============================================
+// ESTADÍSTICAS
+// ============================================
 
 function actualizarEstadisticas() {
 
@@ -511,6 +418,7 @@ function actualizarEstadisticas() {
 
     const regiones =
         new Set(
+
             pokemons.map(
                 pokemon =>
                     pokemon.region
@@ -525,9 +433,9 @@ function actualizarEstadisticas() {
 }
 
 
-/* =========================
-   FILTROS
-========================= */
+// ============================================
+// FILTROS
+// ============================================
 
 async function filtrarPokemons() {
 
@@ -545,16 +453,22 @@ async function filtrarPokemons() {
         pokemons.filter(
             pokemon => {
 
+
                 const coincideNombre =
                     pokemon.nombre
                         .toLowerCase()
-                        .includes(texto);
+                        .includes(
+                            texto
+                        );
 
 
                 const coincideRegion =
                     region === "todos"
+
                     ||
-                    pokemon.region === region;
+
+                    pokemon.region ===
+                        region;
 
 
                 return (
@@ -572,9 +486,9 @@ async function filtrarPokemons() {
 }
 
 
-/* =========================
-   EVENTOS
-========================= */
+// ============================================
+// EVENTOS
+// ============================================
 
 buscador.addEventListener(
     "input",
@@ -588,12 +502,8 @@ filtroRegion.addEventListener(
 );
 
 
-/* =========================
-   INICIO
-========================= */
+// ============================================
+// INICIO
+// ============================================
 
-mostrarPokemons(
-    pokemons
-);
-
-actualizarEstadisticas();
+cargarPokemons();
