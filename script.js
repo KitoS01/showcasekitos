@@ -21,8 +21,7 @@ const filtroRegion =
 // API PROPIA
 // ============================================
 
-const API_URL =
-    "http://localhost:3000/api/pokemons";
+const API_URL = "/api/pokemons";
 
 
 // ============================================
